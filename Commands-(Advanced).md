@@ -1,0 +1,26 @@
+- `/ap`
+  - `/ap collection`
+    - `/ap collection create <name>`
+    - `/ap collection delete <name>`
+    - `/ap collection info <name>`
+    - `/ap collection list`
+    - `/ap collection subjects <name>`
+  - `/ap subject`
+    - `/ap subject create <collection> <name>`
+    - `/ap subject delete <collection> <name>`
+    - `/ap subject info <collection> <name>`
+    - `/ap subject perm`
+      - `/ap subject perm clear`
+      - `/ap subject perm define <collection> <name> <permission> [<value>]`
+      - `/ap subject perm get <collection> <name> <permission>`
+      - `/ap subject perm list`
+      - `/ap subject perm undefine <collection> <name> <permission>`
+    - `/ap subject option`
+      - `/ap subject option clear`
+      - `/ap subject option get <collection> <name> <option>`
+      - `/ap subject option list
+      - `/ap subject option set <collection> <name> <option>`
+    - `/ap subject parent`
+      - `/ap subject parent add <sourceCollection> <sourceName> <parentCollection> <parentName>`
+      - `/ap subject parent list <collection> <name>`
+      - `/ap subject parent remove <sourceCollection> <sourceName> <parentCollection> <parentName>`

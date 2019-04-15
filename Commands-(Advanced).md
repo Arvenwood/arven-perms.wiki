@@ -9,6 +9,11 @@
     - `/ap subject create <collection> <name>`
     - `/ap subject delete <collection> <name>`
     - `/ap subject info <collection> <name>`
+    - `/ap subject option`
+      - `/ap subject option clear <collection> <name>`
+      - `/ap subject option get <collection> <name> <option>`
+      - `/ap subject option list <collection> <name>`
+      - `/ap subject option set <collection> <name> <option>`
     - `/ap subject parent`
       - `/ap subject parent add <sourceCollection> <sourceName> <parentCollection> <parentName>`
       - `/ap subject parent clear <collection> <name>`
@@ -20,8 +25,3 @@
       - `/ap subject perm define <collection> <name> <permission> [<value>]`
       - `/ap subject perm list <collection> <name>`
       - `/ap subject perm undefine <collection> <name> <permission>`
-    - `/ap subject option`
-      - `/ap subject option clear <collection> <name>`
-      - `/ap subject option get <collection> <name> <option>`
-      - `/ap subject option list <collection> <name>`
-      - `/ap subject option set <collection> <name> <option>`

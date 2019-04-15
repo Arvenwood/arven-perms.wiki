@@ -18,7 +18,7 @@
     - `/ap subject option`
       - `/ap subject option clear`
       - `/ap subject option get <collection> <name> <option>`
-      - `/ap subject option list
+      - `/ap subject option list`
       - `/ap subject option set <collection> <name> <option>`
     - `/ap subject parent`
       - `/ap subject parent add <sourceCollection> <sourceName> <parentCollection> <parentName>`

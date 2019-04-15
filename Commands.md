@@ -21,3 +21,6 @@
       - `/ap group perm define <group> <permission> [<value>]`
       - `/ap group perm list <group>`
       - `/ap group perm undefine <group> <permission>`
+  - `/ap user`
+    - `/ap user info <user>`
+    

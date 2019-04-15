@@ -1,0 +1,23 @@
+- `/ap` or `/aperms`
+  - `/ap group`
+    - `/ap group create <group>`
+    - `/ap group delete <group>`
+    - `/ap group info <group>`
+    - `/ap group weight <group> <weight>`
+    - `/ap group option`
+      - `/ap group option check <group> <option>`
+      - `/ap group option clear <group>`
+      - `/ap group option define <group> <option> <value>`
+      - `/ap group option list <group>`
+      - `/ap group option undefine <group> <option>`
+    - `/ap group parent`
+      - `/ap group parent add <group> <parent>`
+      - `/ap group parent clear <group>`
+      - `/ap group parent list <group>`
+      - `/ap group parent remove <group>`
+    - `/ap group perm`
+      - `/ap group perm check <group> <permission>`
+      - `/ap group perm clear <group>`
+      - `/ap group perm define <group> <permission> [<value>]`
+      - `/ap group perm list <group>`
+      - `/ap group perm undefine <group> <permission>`

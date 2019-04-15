@@ -22,6 +22,6 @@
       - `/ap subject option set <collection> <name> <option>`
     - `/ap subject parent`
       - `/ap subject parent add <sourceCollection> <sourceName> <parentCollection> <parentName>`
-      - `/ap subject parent clear <collection> <name>
+      - `/ap subject parent clear <collection> <name>`
       - `/ap subject parent list <collection> <name>`
       - `/ap subject parent remove <sourceCollection> <sourceName> <parentCollection> <parentName>`

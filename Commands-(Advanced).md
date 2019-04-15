@@ -10,9 +10,9 @@
     - `/ap subject delete <collection> <name>`
     - `/ap subject info <collection> <name>`
     - `/ap subject perm`
+      - `/ap subject perm check <collection> <name> <permission>`
       - `/ap subject perm clear <collection> <name>`
       - `/ap subject perm define <collection> <name> <permission> [<value>]`
-      - `/ap subject perm get <collection> <name> <permission>`
       - `/ap subject perm list <collection> <name>`
       - `/ap subject perm undefine <collection> <name> <permission>`
     - `/ap subject option`

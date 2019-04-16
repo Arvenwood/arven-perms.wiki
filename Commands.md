@@ -14,7 +14,7 @@
       - `/ap group parent add <group> <parent>`
       - `/ap group parent clear <group>`
       - `/ap group parent list <group>`
-      - `/ap group parent remove <group>`
+      - `/ap group parent remove <group> <parent>`
     - `/ap group perm`
       - `/ap group perm check <group> <permission>`
       - `/ap group perm clear <group>`
@@ -23,4 +23,21 @@
       - `/ap group perm undefine <group> <permission>`
   - `/ap user`
     - `/ap user info <user>`
+    - `/ap user option`
+      - `/ap user option check <user> <option>`
+      - `/ap user option clear <user>`
+      - `/ap user option define <user> <option> <value>`
+      - `/ap user option list <user>`
+      - `/ap user option undefine <user> <option>`
+    - `/ap user parent`
+      - `/ap user parent add <user> <group>`
+      - `/ap user parent clear <user>`
+      - `/ap user parent list <user>`
+      - `/ap user parent remove <user> <group>`
+    - `/ap user perm`
+      - `/ap user perm check <user> <permission>`
+      - `/ap user perm clear <user>`
+      - `/ap user perm define <user> <permission> [<value>]`
+      - `/ap user perm list <user>`
+      - `/ap user perm undefine <user> <permisison>`
     

@@ -1,10 +1,10 @@
 - `/ap`
   - `/ap collection`
-    - `/ap collection <name> create`
+    - `/ap collection list`
     - `/ap collection <collection> delete`
     - `/ap collection <collection> info`
-    - `/ap collection list`
     - `/ap collection <collection> subjects`
+    - `/ap collection <name> create`
   - `/ap subject`
     - `/ap subject create <collection> <name>`
     - `/ap subject delete <collection> <name>`

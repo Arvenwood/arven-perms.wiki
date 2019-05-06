@@ -68,7 +68,7 @@ This page lists all commands related to managing groups.
 
 #
 
-#### `/ap group <group> permission <permission> define [value=true]`
+#### `/ap group <group> permission <permission> define [<value>=true]`
 ##### Adds the given permission to the given group.
 ##### Permission: `arven.perms.group.permission.define`
 

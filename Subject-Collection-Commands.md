@@ -98,7 +98,7 @@ This page lists all commands related to managing subject collections, like users
 
 #
 
-#### `/ap collection <collection> subject <subject> permission <permission> define [value=true]`
+#### `/ap collection <collection> subject <subject> permission <permission> define [<value>=true]`
 ##### Adds the given permission to the given subject.
 ##### Permission: `arven.perms.collection.subject.permission.define`
 

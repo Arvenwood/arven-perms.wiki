@@ -1,43 +1,23 @@
-- `/ap` or `/aperms`
-  - `/ap group`
-    - `/ap group create <group>`
-    - `/ap group delete <group>`
-    - `/ap group info <group>`
-    - `/ap group weight <group> <weight>`
-    - `/ap group option`
-      - `/ap group option check <group> <option>`
-      - `/ap group option clear <group>`
-      - `/ap group option define <group> <option> <value>`
-      - `/ap group option list <group>`
-      - `/ap group option undefine <group> <option>`
-    - `/ap group parent`
-      - `/ap group parent add <group> <parent>`
-      - `/ap group parent clear <group>`
-      - `/ap group parent list <group>`
-      - `/ap group parent remove <group> <parent>`
-    - `/ap group perm`
-      - `/ap group perm check <group> <permission>`
-      - `/ap group perm clear <group>`
-      - `/ap group perm define <group> <permission> [<value>]`
-      - `/ap group perm list <group>`
-      - `/ap group perm undefine <group> <permission>`
-  - `/ap user`
-    - `/ap user info <user>`
-    - `/ap user option`
-      - `/ap user option check <user> <option>`
-      - `/ap user option clear <user>`
-      - `/ap user option define <user> <option> <value>`
-      - `/ap user option list <user>`
-      - `/ap user option undefine <user> <option>`
-    - `/ap user parent`
-      - `/ap user parent add <user> <group>`
-      - `/ap user parent clear <user>`
-      - `/ap user parent list <user>`
-      - `/ap user parent remove <user> <group>`
-    - `/ap user perm`
-      - `/ap user perm check <user> <permission>`
-      - `/ap user perm clear <user>`
-      - `/ap user perm define <user> <permission> [<value>]`
-      - `/ap user perm list <user>`
-      - `/ap user perm undefine <user> <permisison>`
-    
+## Group Commands
+- `/ap groups list` - Lists all groups.
+#
+- `/ap group <name> create` - Create a group.
+- `/ap group <group> delete` - Delete a group.
+- `/ap group <group> info` - Get info about a group.
+#
+- `/ap group <group> parents clear` - Clears a group's parents.
+- `/ap group <group> parents list` - Lists a group's parents.
+- `/ap group <group> parent <parent> add` - Adds a parent to the given group.
+- `/ap group <group> parent <parent> remove` - Adds a parent to the given group.
+#
+- `/ap group <group> permissions clear` - Clears a group's permissions.
+- `/ap group <group> permissions list` - Lists a group's permissions.
+- `/ap group <group> permission <permission> check` - Checks whether the given group has the given permission.
+- `/ap group <group> permission <permission> define [value=true]` - Defines the given permission for the given group.
+- `/ap group <group> permission <permission> undefine` - Undefines (removes) the given permission for the given group.
+#
+- `/ap group <group> options clear` - Clears a group's options.
+- `/ap group <group> options list` - Lists a group's options.
+- `/ap group <group> option <key> check` - Checks whether the given group has the given option.
+- `/ap group <group> option <key> define <value>` - Defines the given option for the given group.
+- `/ap group <group> option <key> undefine` - Undefines (removes) the given option for the given group.

@@ -1,23 +1,109 @@
-## Group Commands
-- `/ap groups list` - Lists all groups.
+This page lists all commands related to managing groups.
+
 #
-- `/ap group <name> create`
-- `/ap group <group> delete`
-- `/ap group <group> info`
+
+#### `/ap groups list`
+##### Lists all groups.
+##### Permission: `arven.perms.groups.list`
+
 #
-- `/ap group <group> parents clear`
-- `/ap group <group> parents list`
-- `/ap group <group> parent <parent> add`
-- `/ap group <group> parent <parent> remove`
+
+#### `/ap group <name> create`
+##### Creates a group with the given name.
+##### Permission: `arven.perms.group.create`
+
 #
-- `/ap group <group> permissions clear`
-- `/ap group <group> permissions list`
-- `/ap group <group> permission <permission> check`
-- `/ap group <group> permission <permission> define [value=true]`
-- `/ap group <group> permission <permission> undefine`
+
+#### `/ap group <group> delete`
+##### Deletes the given group.
+##### Permission: `arven.perms.group.delete`
+
 #
-- `/ap group <group> options clear`
-- `/ap group <group> options list`
-- `/ap group <group> option <key> check`
-- `/ap group <group> option <key> define <value>`
-- `/ap group <group> option <key> undefine`
+
+#### `/ap group <group> info`
+##### Provides information about the given group.
+##### Permission: `arven.perms.group.info`
+
+#
+
+#### `/ap group <group> parents clear`
+##### Removes all of the given group's parents.
+##### Permission: `arven.perms.group.parent.clear`
+
+#
+
+#### `/ap group <group> parents list`
+##### Lists all of the given group's parents.
+##### Permission: `arven.perms.group.parent.list`
+
+#
+
+#### `/ap group <group> parent <parentGroup> add`
+##### Adds the given parent group as a parent to the given group.
+##### Permission: `arven.perms.group.parent.add`
+
+#
+
+#### `/ap group <group> parent <parentGroup> remove`
+##### Removes the given parent group as a parent to the given group.
+##### Permission: `arven.perms.group.parent.remove`
+
+#
+
+#### `/ap group <group> permissions clear`
+##### Clears the given group's permissions.
+##### Permission: `arven.perms.group.permission.clear`
+
+#
+
+#### `/ap group <group> permissions list`
+##### Lists the given group's permissions.
+##### Permission: `arven.perms.group.permission.list`
+
+#
+
+#### `/ap group <group> permission <permission> check`
+##### Checks if the given group has the given permission.
+##### Permission: `arven.perms.group.permission.check`
+
+#
+
+#### `/ap group <group> permission <permission> define [value=true]`
+##### Adds the given permission to the given group.
+##### Permission: `arven.perms.group.permission.define`
+
+#
+
+#### `/ap group <group> permission <permission> undefine`
+##### Removes the given permission from the given group.
+##### Permission: `arven.perms.group.permission.undefine`
+
+#
+
+#### `/ap group <group> options clear`
+##### Clears the given group's options.
+##### Permission: `arven.perms.group.option.clear`
+
+#
+
+#### `/ap group <group> options list`
+##### Lists the given group's options.
+##### Permission: `arven.perms.group.option.list`
+
+#
+
+#### `/ap group <group> option <key> check`
+##### Checks if the given group has the given option.
+##### Permission: `arven.perms.group.option.check`
+
+#
+
+#### `/ap group <group> option <key> define <value>`
+##### Adds the given option to the given group.
+##### Permission: `arven.perms.group.option.define`
+
+#
+
+#### `/ap group <group> option <key> undefine`
+##### Removes the given option from the given group.
+##### Permission: `arven.perms.group.option.undefine`

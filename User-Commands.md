@@ -68,7 +68,7 @@ This page lists all commands related to managing users.
 
 #
 
-#### `/ap user <user> permission <permission> define [value=true]`
+#### `/ap user <user> permission <permission> define [<value>=true]`
 ##### Adds the given permission to the given user.
 ##### Permission: `arven.perms.user.permission.define`
 

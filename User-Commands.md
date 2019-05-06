@@ -1,4 +1,3 @@
-## User Commands
 This page lists all commands related to managing users.
 
 #

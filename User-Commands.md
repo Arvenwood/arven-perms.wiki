@@ -8,18 +8,6 @@ This page lists all commands related to managing users.
 
 #
 
-#### `/ap user <name> create`
-##### Creates a user with the given name.
-##### Permission: `arven.perms.user.create`
-
-#
-
-#### `/ap user <user> delete`
-##### Deletes the given user.
-##### Permission: `arven.perms.user.delete`
-
-#
-
 #### `/ap user <user> info`
 ##### Provides information about the given user.
 ##### Permission: `arven.perms.user.info`

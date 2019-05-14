@@ -1,5 +1,35 @@
 This page lists all commands related to managing groups.
 
+### Index
+
+- `/ap`
+  - `groups`
+    - [`list`]()
+  - [`group <name> create`]()
+  - `group <group>`
+    - [`delete`]()
+    - [`info`]()
+    - `options`
+      - [`clear`]()
+      - [`list`]()
+    - `option`
+      - [`check`]()
+      - [`define`]()
+      - [`undefine`]()
+    - `parents`
+      - [`clear`]()
+      - [`list`]()
+    - `parent <parentGroup>`
+      - [`add`]()
+      - [`remove`]()
+    - `permissions`
+      - [`clear`]()
+      - [`list`]()
+    - `permission <permission>`
+      - [`check`]()
+      - [`define`]()
+      - [`undefine`]()
+
 #
 
 #### `/ap groups list`

@@ -4,8 +4,8 @@ This page lists all commands related to managing groups.
 
 - `/ap`
   - `groups`
-    - [`list`]()
-  - [`group <name> create`]()
+    - [`list`](#ap-groups-list)
+  - [`group <name> create`](#ap-group-name-create)
   - `group <group>`
     - [`delete`]()
     - [`info`]()

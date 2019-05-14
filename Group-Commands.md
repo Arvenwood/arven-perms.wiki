@@ -7,28 +7,28 @@ This page lists all commands related to managing groups.
     - [`list`](#ap-groups-list)
   - [`group <name> create`](#ap-group-name-create)
   - `group <group>`
-    - [`delete`]()
-    - [`info`]()
+    - [`delete`](#ap-group-group-delete)
+    - [`info`](#ap-group-group-info)
     - `options`
-      - [`clear`]()
-      - [`list`]()
+      - [`clear`](#ap-group-group-options-clear)
+      - [`list`](#ap-group-group-options-list)
     - `option`
-      - [`check`]()
-      - [`define`]()
-      - [`undefine`]()
+      - [`check`](#ap-group-group-option-check)
+      - [`define`](#ap-group-group-option-define)
+      - [`undefine`](#ap-group-group-option-undefine)
     - `parents`
-      - [`clear`]()
-      - [`list`]()
+      - [`clear`](#ap-group-group-parents-clear)
+      - [`list`](#ap-group-group-parents-list)
     - `parent <parentGroup>`
-      - [`add`]()
-      - [`remove`]()
+      - [`add`](#ap-group-group-parent-parentGroup-add)
+      - [`remove`](#ap-group-group-parent-parentGroup-remove)
     - `permissions`
-      - [`clear`]()
-      - [`list`]()
+      - [`clear`](#ap-group-group-permissions-clear)
+      - [`list`](#ap-group-group-permissions-list)
     - `permission <permission>`
-      - [`check`]()
-      - [`define`]()
-      - [`undefine`]()
+      - [`check`](#ap-group-group-permission-permission-check)
+      - [`define`](#ap-group-group-permission-permission-define)
+      - [`undefine`](#ap-group-group-permission-permission-undefine)
 
 #
 

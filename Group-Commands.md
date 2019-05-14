@@ -20,8 +20,8 @@ This page lists all commands related to managing groups.
       - [`clear`](#ap-group-group-parents-clear)
       - [`list`](#ap-group-group-parents-list)
     - `parent <parentGroup>`
-      - [`add`](#ap-group-group-parent-parentGroup-add)
-      - [`remove`](#ap-group-group-parent-parentGroup-remove)
+      - [`add`](#ap-group-group-parent-parentgroup-add)
+      - [`remove`](#ap-group-group-parent-parentgroup-remove)
     - `permissions`
       - [`clear`](#ap-group-group-permissions-clear)
       - [`list`](#ap-group-group-permissions-list)
@@ -53,6 +53,36 @@ This page lists all commands related to managing groups.
 #### `/ap group <group> info`
 ##### Provides information about the given group.
 ##### Permission: `arven.perms.group.info`
+
+#
+
+#### `/ap group <group> options clear`
+##### Clears the given group's options.
+##### Permission: `arven.perms.group.option.clear`
+
+#
+
+#### `/ap group <group> options list`
+##### Lists the given group's options.
+##### Permission: `arven.perms.group.option.list`
+
+#
+
+#### `/ap group <group> option <key> check`
+##### Checks if the given group has the given option.
+##### Permission: `arven.perms.group.option.check`
+
+#
+
+#### `/ap group <group> option <key> define <value>`
+##### Adds the given option to the given group.
+##### Permission: `arven.perms.group.option.define`
+
+#
+
+#### `/ap group <group> option <key> undefine`
+##### Removes the given option from the given group.
+##### Permission: `arven.perms.group.option.undefine`
 
 #
 
@@ -107,33 +137,3 @@ This page lists all commands related to managing groups.
 #### `/ap group <group> permission <permission> undefine`
 ##### Removes the given permission from the given group.
 ##### Permission: `arven.perms.group.permission.undefine`
-
-#
-
-#### `/ap group <group> options clear`
-##### Clears the given group's options.
-##### Permission: `arven.perms.group.option.clear`
-
-#
-
-#### `/ap group <group> options list`
-##### Lists the given group's options.
-##### Permission: `arven.perms.group.option.list`
-
-#
-
-#### `/ap group <group> option <key> check`
-##### Checks if the given group has the given option.
-##### Permission: `arven.perms.group.option.check`
-
-#
-
-#### `/ap group <group> option <key> define <value>`
-##### Adds the given option to the given group.
-##### Permission: `arven.perms.group.option.define`
-
-#
-
-#### `/ap group <group> option <key> undefine`
-##### Removes the given option from the given group.
-##### Permission: `arven.perms.group.option.undefine`
